@@ -40,7 +40,7 @@ export const GET: APIRoute = async () => {
   } catch (err) {
     // Printify down: still serve the static pages rather than an error.
     const message = err instanceof Error ? err.message : String(err);
-    console.error(`[sitemap] Failed to load products: ${message}`, err);
+    console.error('[sitemap] Failed to load products:', message, err);
   }
 
   const urls = paths
