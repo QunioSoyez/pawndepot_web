@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /cart
+Disallow: /checkout/
+Disallow: /api/
+
+Sitemap: https://pawndepot.shop/sitemap.xml
