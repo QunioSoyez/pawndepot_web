@@ -60,6 +60,9 @@ const navLinks = [
     <meta property="og:type" content="website" />
     <meta property="og:image" content={new URL('/logo.png', Astro.url).href} />
     <meta name="theme-color" content="#ce2223" />
+
+    <!-- Counterscale tracker: served by our own Worker; no SRI hash because tracker.js changes on every Counterscale upgrade -->
+    <script is:inline id="counterscale-script" data-site-id="pawndepot" src="https://stats.michaelbarnes.xyz/tracker.js" defer></script> <!-- nosemgrep: html.security.audit.missing-integrity.missing-integrity -->
   </head>
 
   <body>
